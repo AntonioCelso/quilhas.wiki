@@ -1,0 +1,7 @@
+== Freecad==
+Usando a v0.17 Freecad
+== Sweep vs Loft ==
+O sweep apresenta problemas de inconsistências, ligando duas sketches, com pequenas variações ele transforma em Shell desconectada, que é ruim para trabalhar com operações entre sólidos,
+Extrudar pode servir pra transformar um shell em sólido.
+O loft pode ser usado, a desvantagem que é preciso fazer vários perfis
+=== Draft vs Sketcher ==
